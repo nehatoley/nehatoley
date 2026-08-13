@@ -1,24 +1,74 @@
-# Hi, I'm Neha 👋
+<h1 align="center">Hi, I'm Neha 👋</h1>
+<h3 align="center">Software Developer | Python | MERN Stack | Growing into Data Analysis & Data Science</h3>
 
-MCA student building projects across full-stack development, data analysis, and machine learning. I like turning ideas into working apps — from real-time attendance systems to AI-powered learning tools.
+<p align="center">
+I'm a software developer who builds with Python and the MERN stack, Currently MCA Graduate. I like solving real problems through code — from real-time systems to AI-powered tools — and I'm actively expanding into data analysis and data science as I go through my coursework.
+</p>
 
-## 🔭 What I'm building
-- **KLAP** — AI-powered learning platform for kids using YOLOv8 object detection
-- **AttendPro** — Real-time student attendance system (React + Node + REST APIs)
-- **Len-Den App** — Digital ledger system replacing paper-based bookkeeping (Django)
-
-## 🛠️ Tech Stack
-**Languages:** Python, JavaScript  
-**Backend:** Django, Node.js, Express  
-**Frontend:** React.js  
-**Data & ML:** Data Analysis, Machine Learning, YOLOv8  
-**Stack:** MERN
-
-## 🌱 Currently learning
-Machine Learning & Data Analysis in more depth
-
-## 📫 Connect with me
-[LinkedIn](https://www.linkedin.com/in/neha-toley-26962529b)
+<p align="center">
+  <a href="https://www.linkedin.com/in/neha-toley-26962529b">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
-⭐️ Check out my pinned repositories below to see what I've been working on!
+
+### 💻 Projects
+
+| Project | What it does |
+|---|---|
+| [**KLAP**](https://github.com/nehatoley/KLAP-Kids-Learning-Assessment-Platform) | AI-powered kids' learning platform using Python + YOLOv8 object detection |
+| [**AttendPro**](https://github.com/nehatoley/AttendPro) | Real-time student attendance system — React + Node + RESTful CRUD APIs |
+| [**Len-Den App**](https://github.com/nehatoley/Len-Den-App-Digital-Ledger-System) | Digital ledger system replacing paper-based bookkeeping — built with Django (Python) |
+
+---
+
+### 📈 Growing into Data Analysis & Data Science
+
+Keeping this section honest and updated as I actually go through my lectures — not aspirational:
+
+- [ ] Learning: [e.g. "Pandas & NumPy fundamentals — Week 3"]
+- [ ] Learning: [e.g. "SQL for data analysis"]
+- [ ] Learning: [e.g. "Data visualization with Matplotlib/Seaborn"]
+- [x] Completed: [e.g. "Intro to ML — supervised learning basics"]
+
+> Updated as my coursework progresses.
+
+---
+
+### 🛠️ Tech Stack
+
+**Core:**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+</p>
+
+**MERN Stack:**
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
+</p>
+
+**Data & ML (learning):**
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLOv8-purple?style=flat" />
+</p>
+
+---
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nehatoley&show_icons=true&theme=default" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nehatoley" width="48%" />
+</p>
+
+---
+
+<p align="center"><i>Software developer today, data-driven developer in progress. Let's connect on LinkedIn!</i></p>
