@@ -65,7 +65,7 @@ Keeping this section honest and updated as I actually go through my lectures —
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=nehatoley&show_icons=true&theme=default" width="48%" />
+  <img src="https://github-readme-stats.athul.dev/api?username=nehatoley&show_icons=true&theme=default" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nehatoley" width="48%" />
 </p>
 
