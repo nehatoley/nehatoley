@@ -2,7 +2,7 @@
 <h3 align="center">Software Developer | Python | MERN Stack | Growing into Data Analysis & Data Science</h3>
 
 <p align="center">
-I'm a software developer who builds with Python and the MERN stack, Currently MCA Graduate. I like solving real problems through code — from real-time systems to AI-powered tools — and I'm actively expanding into data analysis and data science as I go through my coursework.
+I'm a software developer who builds with Python and the MERN stack, currently MCA Graduated. I like solving real problems through code — from real-time systems to AI-powered tools — and I'm actively expanding into data analysis and data science as I go through my coursework.
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@ Keeping this section honest and updated as I actually go through my lectures —
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.athul.dev/api?username=nehatoley&show_icons=true&theme=default" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nehatoley&show_icons=true&theme=default" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nehatoley" width="48%" />
 </p>
 
